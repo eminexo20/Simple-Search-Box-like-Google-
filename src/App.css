@@ -1,0 +1,14 @@
+.image-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+    justify-content: center;
+  }
+  
+  .image-list img {
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+  }
+  
